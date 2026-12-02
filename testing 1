@@ -7786,3 +7786,32 @@ print(test_enabled)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 17
+# Language: C++
+# Type: Addition
+# Generated: 2026-12-02T03:54:41.567Z
+# Run ID: c5890c65
+# Commit: 1/11
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_17_c5890c65 = r"""
+
+int synthetic_a = 10;
+
+int synthetic_b = 20;
+
+int synthetic_result =
+    synthetic_a +
+    synthetic_b;
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
