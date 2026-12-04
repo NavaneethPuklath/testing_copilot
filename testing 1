@@ -8648,3 +8648,34 @@ int synthetic_numbers[] = {
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 21
+# Language: C++
+# Type: For Loop
+# Generated: 2026-12-04T06:56:37.643Z
+# Run ID: 9e522350
+# Commit: 5/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_21_9e522350 = r"""
+
+for (
+    int synthetic_i = 0;
+    synthetic_i < 5;
+    synthetic_i++
+) {
+
+    // controlled test
+
+}
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
