@@ -8586,3 +8586,30 @@ for (
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 28
+# Language: Python
+# Type: Lambda
+# Generated: 2026-12-04T06:56:30.635Z
+# Run ID: 7adb3c6a
+# Commit: 3/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_square = (
+    lambda x: x * x
+)
+
+synthetic_result = (
+    synthetic_square(5)
+)
+
+print(synthetic_result)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
