@@ -8907,3 +8907,30 @@ int syntheticAdd(
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 28
+# Language: Python
+# Type: Lambda
+# Generated: 2026-12-04T06:57:08.439Z
+# Run ID: f540e234
+# Commit: 14/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_square = (
+    lambda x: x * x
+)
+
+synthetic_result = (
+    synthetic_square(5)
+)
+
+print(synthetic_result)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
