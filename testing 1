@@ -8965,3 +8965,34 @@ while (
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 14
+# Language: Python
+# Type: Maximum Value
+# Generated: 2026-12-04T23:06:34.008Z
+# Run ID: 744382a7
+# Commit: 2/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+    10,
+    50,
+    20,
+    80,
+    30
+]
+
+synthetic_maximum = max(
+    synthetic_numbers
+)
+
+print(synthetic_maximum)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
