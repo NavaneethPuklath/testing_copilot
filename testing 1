@@ -9166,3 +9166,41 @@ print(test_status)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 30
+# Language: Python
+# Type: Search
+# Generated: 2026-12-04T23:06:54.929Z
+# Run ID: 555e5bbe
+# Commit: 9/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+
+    10,
+
+    20,
+
+    30,
+
+    40
+
+]
+
+synthetic_target = 30
+
+synthetic_found = (
+    synthetic_target
+    in synthetic_numbers
+)
+
+print(synthetic_found)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
