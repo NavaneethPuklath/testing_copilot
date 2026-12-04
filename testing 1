@@ -8373,3 +8373,36 @@ print(synthetic_maximum)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 29
+# Language: Python
+# Type: Sorting
+# Generated: 2026-12-04T06:50:31.121Z
+# Run ID: 93fc68af
+# Commit: 5/10
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+
+    5,
+
+    2,
+
+    8,
+
+    1
+
+]
+
+synthetic_numbers.sort()
+
+print(synthetic_numbers)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
