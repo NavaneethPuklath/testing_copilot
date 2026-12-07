@@ -9582,3 +9582,34 @@ print(synthetic_numbers)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 22
+# Language: C++
+# Type: While Loop
+# Generated: 2026-12-07T10:47:53.225Z
+# Run ID: 17bb2723
+# Commit: 8/8
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_22_17bb2723 = r"""
+
+int synthetic_counter = 0;
+
+while (
+    synthetic_counter < 5
+) {
+
+    synthetic_counter++;
+
+}
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
