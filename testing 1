@@ -9905,3 +9905,36 @@ int syntheticAdd(
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 29
+# Language: Python
+# Type: Sorting
+# Generated: 2026-12-07T10:49:29.312Z
+# Run ID: f56b8cbb
+# Commit: 3/12
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+
+    5,
+
+    2,
+
+    8,
+
+    1
+
+]
+
+synthetic_numbers.sort()
+
+print(synthetic_numbers)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
