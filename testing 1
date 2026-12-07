@@ -10139,3 +10139,24 @@ print(test_result)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 6
+# Language: Python
+# Type: For Loop
+# Generated: 2026-12-07T10:49:57.677Z
+# Run ID: ef5fae8f
+# Commit: 11/12
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+for test_index in range(5):
+
+    print(test_index)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
