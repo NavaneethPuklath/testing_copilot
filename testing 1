@@ -9756,3 +9756,31 @@ int synthetic_test_value = 16;
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 4
+# Language: Python
+# Type: List
+# Generated: 2026-12-07T10:48:50.293Z
+# Run ID: f6469268
+# Commit: 6/8
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+test_numbers = [
+    1,
+    2,
+    3,
+    4,
+    5
+]
+
+for number in test_numbers:
+    print(number)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
