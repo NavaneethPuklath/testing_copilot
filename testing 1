@@ -10585,3 +10585,30 @@ print(synthetic_tuple)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 28
+# Language: Python
+# Type: Lambda
+# Generated: 2026-12-20T00:51:21.344Z
+# Run ID: b4129256
+# Commit: 5/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_square = (
+    lambda x: x * x
+)
+
+synthetic_result = (
+    synthetic_square(5)
+)
+
+print(synthetic_result)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
