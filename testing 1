@@ -10301,3 +10301,34 @@ print(test_status)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 21
+# Language: C++
+# Type: For Loop
+# Generated: 2026-12-20T00:50:48.599Z
+# Run ID: cf342081
+# Commit: 5/10
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_21_cf342081 = r"""
+
+for (
+    int synthetic_i = 0;
+    synthetic_i < 5;
+    synthetic_i++
+) {
+
+    // controlled test
+
+}
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
