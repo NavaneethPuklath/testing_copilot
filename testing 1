@@ -10943,3 +10943,24 @@ print(synthetic_maximum)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 6
+# Language: Python
+# Type: For Loop
+# Generated: 2026-12-20T00:52:00.076Z
+# Run ID: 01fa766b
+# Commit: 4/14
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+for test_index in range(5):
+
+    print(test_index)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
