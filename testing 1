@@ -10222,3 +10222,32 @@ print(synthetic_squares)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 17
+# Language: C++
+# Type: Addition
+# Generated: 2026-12-20T00:50:40.568Z
+# Run ID: 13d79825
+# Commit: 2/10
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_17_13d79825 = r"""
+
+int synthetic_a = 10;
+
+int synthetic_b = 20;
+
+int synthetic_result =
+    synthetic_a +
+    synthetic_b;
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
