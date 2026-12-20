@@ -11286,3 +11286,32 @@ if (
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 17
+# Language: C++
+# Type: Addition
+# Generated: 2026-12-20T00:54:42.896Z
+# Run ID: b8ac4068
+# Commit: 3/5
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_17_b8ac4068 = r"""
+
+int synthetic_a = 10;
+
+int synthetic_b = 20;
+
+int synthetic_result =
+    synthetic_a +
+    synthetic_b;
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
