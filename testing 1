@@ -12562,3 +12562,34 @@ print(synthetic_found)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 14
+# Language: Python
+# Type: Maximum Value
+# Generated: 2026-12-21T00:31:27.006Z
+# Run ID: 1366f080
+# Commit: 15/15
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+    10,
+    50,
+    20,
+    80,
+    30
+]
+
+synthetic_maximum = max(
+    synthetic_numbers
+)
+
+print(synthetic_maximum)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
