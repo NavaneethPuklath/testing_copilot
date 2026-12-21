@@ -12268,3 +12268,32 @@ for number in test_numbers:
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 17
+# Language: C++
+# Type: Addition
+# Generated: 2026-12-21T00:30:56.268Z
+# Run ID: 1413eb5f
+# Commit: 5/15
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_17_1413eb5f = r"""
+
+int synthetic_a = 10;
+
+int synthetic_b = 20;
+
+int synthetic_result =
+    synthetic_a +
+    synthetic_b;
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
