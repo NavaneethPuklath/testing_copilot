@@ -12240,3 +12240,31 @@ print(test_message)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 4
+# Language: Python
+# Type: List
+# Generated: 2026-12-21T00:30:53.176Z
+# Run ID: 43002cb5
+# Commit: 4/15
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+test_numbers = [
+    1,
+    2,
+    3,
+    4,
+    5
+]
+
+for number in test_numbers:
+    print(number)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
