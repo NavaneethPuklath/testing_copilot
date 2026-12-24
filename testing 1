@@ -13475,3 +13475,41 @@ for test_index in range(5):
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 30
+# Language: Python
+# Type: Search
+# Generated: 2026-12-24T01:10:04.738Z
+# Run ID: c3e7571b
+# Commit: 5/8
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_numbers = [
+
+    10,
+
+    20,
+
+    30,
+
+    40
+
+]
+
+synthetic_target = 30
+
+synthetic_found = (
+    synthetic_target
+    in synthetic_numbers
+)
+
+print(synthetic_found)
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
