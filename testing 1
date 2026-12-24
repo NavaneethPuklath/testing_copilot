@@ -13127,3 +13127,34 @@ bool synthetic_enabled = true;
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 21
+# Language: C++
+# Type: For Loop
+# Generated: 2026-12-24T01:09:14.784Z
+# Run ID: 10d5782d
+# Commit: 2/10
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_21_10d5782d = r"""
+
+for (
+    int synthetic_i = 0;
+    synthetic_i < 5;
+    synthetic_i++
+) {
+
+    // controlled test
+
+}
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
