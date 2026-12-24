@@ -12670,3 +12670,34 @@ print(test_result)
 # ================================================================
 # END SYNTHETIC TEST CHANGE
 # ================================================================
+
+
+
+# ================================================================
+# SYNTHETIC TEST CHANGE
+# Test Case: 21
+# Language: C++
+# Type: For Loop
+# Generated: 2026-12-24T01:08:22.920Z
+# Run ID: 2a6eba17
+# Commit: 4/10
+# Purpose: Controlled GitHub automation experiment
+# ================================================================
+
+synthetic_cpp_21_2a6eba17 = r"""
+
+for (
+    int synthetic_i = 0;
+    synthetic_i < 5;
+    synthetic_i++
+) {
+
+    // controlled test
+
+}
+
+"""
+
+# ================================================================
+# END SYNTHETIC TEST CHANGE
+# ================================================================
